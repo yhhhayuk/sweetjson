@@ -158,5 +158,10 @@
     "id": "panda_frame",
     "name": "Panda Frame",
     "imageUrl": "https://static.wikia.nocookie.net/subwaysurf/images/5/5a/Panda_frame.png"
+  },
+  {
+    "id": "card_frame",
+    "name": "Card Frame",
+    "imageUrl": "https://static.wikia.nocookie.net/subwaysurf/images/0/0d/Card_frame.png"
   }
 ]
