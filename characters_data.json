@@ -1493,6 +1493,12 @@
      "id": "queenofcards",
      "name": "Queen of Cards",
      "imageUrl": "https://static.wikia.nocookie.net/subwaysurf/images/a/a7/QueenofCards1.png"
+   },
+  {
+     "id": "jimbo",
+     "name": "Jimbo",
+     "imageUrl": "https://static.wikia.nocookie.net/subwaysurf/images/8/8c/Jimbo1.png"
    }
+
 
 ]
