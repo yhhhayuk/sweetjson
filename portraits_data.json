@@ -598,5 +598,16 @@
     "id": "meihuasbaobaooutfit_portrait",
     "name": "Meihua's Bao Bao Outfit graffiti",
     "imageUrl": "https://static.wikia.nocookie.net/subwaysurf/images/d/d3/Meihua_graffiti_portrait.png"
+  },
+  {
+    "id": "queenofcardss_portrait",
+    "name": "Queen of Cards's illustration",
+    "imageUrl": "https://static.wikia.nocookie.net/subwaysurf/images/4/46/Queen_of_Cards_illustration_portrait.png"
+  },
+  {
+    "id": "jimbos_portrait",
+    "name": "Jimbo's illustration",
+    "imageUrl": "https://static.wikia.nocookie.net/subwaysurf/images/3/3f/Jimbo_illustration_portrait.png"
   }
+  
 ]
